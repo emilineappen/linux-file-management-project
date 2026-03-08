@@ -1,0 +1,3 @@
+linux powers the cloud
+aws runs on linux
+cloud engineers love linux
